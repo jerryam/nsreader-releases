@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
-  "notes": "修复：点「下载」更新或打开外部链接时 App 卡死。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.4/ns-reader.apk"
+  "version": "0.1.5",
+  "notes": "每天自动签到；帖子里直接赞、加鸡腿、收藏、回复和投票；私信对话；屏蔽词、拉黑、高亮词、特别关注；点外部链接时去掉推广参数。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.5/ns-reader.apk"
 }
