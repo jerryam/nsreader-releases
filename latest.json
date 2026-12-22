@@ -1,5 +1,5 @@
 {
-  "version": "0.1.2",
-  "notes": "没有新功能，用来试一遍更新流程。安装包换了更快的打包方式，体积大了约 3 MB。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.2/ns-reader.apk"
+  "version": "0.1.3",
+  "notes": "登录、邮箱验证、短信和注册页换成了 App 的样子，登录后自动回到阅读界面；从帖子里登录会回到那个帖子。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.3/ns-reader.apk"
 }
