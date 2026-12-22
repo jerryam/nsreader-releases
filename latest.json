@@ -1,5 +1,5 @@
 {
-  "version": "0.1.6",
-  "notes": "搜索移到右上角，可以选站内搜索或谷歌搜索；可以去掉不需要的板块；修复手机上帖子列表有时不显示板块名。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.6/ns-reader.apk"
+  "version": "0.1.7",
+  "notes": "界面重做，有四套主题可选，每套都有浅色和深色；从原网页或登录页返回会回到原来的帖子和楼层；修复快速切换板块时列表变空、误报“没有更多了”、未读数不减等问题；删掉多余的说明文字。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.7/ns-reader.apk"
 }
