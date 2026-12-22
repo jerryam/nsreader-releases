@@ -1,5 +1,5 @@
 {
-  "version": "0.1.8",
-  "notes": "新增护眼主题，到点自动切换白天和黑夜，时间可以自己设；长按帖子可以稍后再看、复制链接、不看这个帖子、拉黑作者；字号有四档；搜索会记住最近搜过的词；看图可以左右滑；代码可以一键复制。更新后外观会换成护眼和定时，可以在“我的 → 外观”里改。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.8/ns-reader.apk"
+  "version": "0.1.9",
+  "notes": "白天和黑夜按日出日落切换，每天自动算，在“我的 → 外观”里选城市，默认北京。原来用定时的会换成日落，想固定时间可以切回定时。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.9/ns-reader.apk"
 }
