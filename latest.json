@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
-  "notes": "登录、邮箱验证、短信和注册页换成了 App 的样子，登录后自动回到阅读界面；从帖子里登录会回到那个帖子。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.3/ns-reader.apk"
+  "version": "0.1.4",
+  "notes": "修复：点「下载」更新或打开外部链接时 App 卡死。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.4/ns-reader.apk"
 }
