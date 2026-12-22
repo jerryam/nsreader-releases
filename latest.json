@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
-  "notes": "可以从 GitHub 收到更新了：首页会提示新版本，也可以在「我的」里手动检查。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.1/ns-reader.apk"
+  "version": "0.1.2",
+  "notes": "没有新功能，用来试一遍更新流程。安装包换了更快的打包方式，体积大了约 3 MB。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.2/ns-reader.apk"
 }
