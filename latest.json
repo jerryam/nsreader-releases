@@ -1,5 +1,5 @@
 {
-  "version": "0.1.11",
-  "notes": "名字改成 NodeSeek，换了新图标；修复夜间打开 App 时会闪一下白的问题。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.11/ns-reader.apk"
+  "version": "0.1.12",
+  "notes": "修复闪退：网页进程被系统关掉或崩溃时，App 会自己恢复，回到刚才的帖子和楼层；在后台被系统清掉，半小时内再打开也能接着看。闪退过的话，“我的”里会多一行“闪退记录”，点一下可以复制。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.12/ns-reader.apk"
 }
