@@ -1,5 +1,5 @@
 {
-  "version": "0.1.12",
-  "notes": "修复闪退：网页进程被系统关掉或崩溃时，App 会自己恢复，回到刚才的帖子和楼层；在后台被系统清掉，半小时内再打开也能接着看。闪退过的话，“我的”里会多一行“闪退记录”，点一下可以复制。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.12/ns-reader.apk"
+  "version": "0.1.13",
+  "notes": "回复里可以直接插表情、传图片，不用再跳原网页。图片传到 NodeImage，第一次用要点一下授权；照片会先压缩，并去掉拍摄地点。另外修复：别人回复里的 Fluent 表情以前不显示；夜间有些 AC娘 表情看不清。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.13/ns-reader.apk"
 }
