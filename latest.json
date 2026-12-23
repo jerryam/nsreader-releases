@@ -1,5 +1,5 @@
 {
-  "version": "0.1.10",
-  "notes": "修复 12 处问题：断网时不再误报“没有内容”“等级不够”，打开时没网会显示重试，网好了切回 App 自动重连；点“接着看”不再误报找不到楼层；只看楼主时也能跳到别人的楼层；点正文目录不再关掉帖子；换板块失败时不再留着旧帖子；日落切换不再晚很久；菜单和签到连点两下只算一次；稍后再看翻页不再漏帖；清除浏览记录不再影响通知；拉黑后撤销会恢复特别关注。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.10/ns-reader.apk"
+  "version": "0.1.11",
+  "notes": "名字改成 NodeSeek，换了新图标；修复夜间打开 App 时会闪一下白的问题。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.11/ns-reader.apk"
 }
