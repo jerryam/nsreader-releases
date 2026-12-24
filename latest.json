@@ -1,5 +1,14 @@
 {
-  "version": "0.1.14",
-  "notes": "私信里也可以插表情了，带表情的私信对方看到的是图。收到的表情直接显示成图，私信列表里显示“[表情]”。另外修复：打开表情面板时，最新一条私信不会被挡住。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.14/ns-reader.apk"
+  "version": "0.1.15",
+  "notes": "更新不用再跳到 GitHub：点“更新”就在 App 里下载，下完直接弹出安装。以后每次只下载和旧版不同的部分，多数时候不到 1 MB；断线或关掉 App 会接着下，下好的不会重下。这一版还要用浏览器下载最后一次。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.15/ns-reader.apk",
+  "size": 23266957,
+  "sha256": "52a96e07a11cb65f199021f8802719349d45cf418aa22970f14d7a1e9771cc88",
+  "parts": [
+    {
+      "from": "",
+      "name": "full.gz",
+      "size": 7201163
+    }
+  ]
 }
