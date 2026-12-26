@@ -1,19 +1,24 @@
 {
-  "version": "0.1.16",
-  "notes": "打开 App 更快看到内容：先显示上次的首页，网站到了再换成最新的。旧列表也能滑、能点帖子。更新后第一次打开还是和以前一样，从第二次开始生效。",
-  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.16/ns-reader.apk",
-  "size": 23274285,
-  "sha256": "4e7ea490ee71f7b0a2ebc0c7057f25bd8910fe77bf5e630b769156a3ec838863",
+  "version": "0.1.17",
+  "notes": "滑列表更顺，少了一顿一顿的感觉。看不见的广告图不再下载，省流量。",
+  "url": "https://github.com/jerryam/nsreader-releases/releases/download/v0.1.17/ns-reader.apk",
+  "size": 23279377,
+  "sha256": "6ab5d63afd12be207ba6db699dcecf900313bdafe19c84ddd3a302b393cbb377",
   "parts": [
     {
       "from": "52a96e07a11cb65f199021f8802719349d45cf418aa22970f14d7a1e9771cc88",
       "name": "from-0.1.15.gz",
-      "size": 446559
+      "size": 470523
+    },
+    {
+      "from": "4e7ea490ee71f7b0a2ebc0c7057f25bd8910fe77bf5e630b769156a3ec838863",
+      "name": "from-0.1.16.gz",
+      "size": 287668
     },
     {
       "from": "",
       "name": "full.gz",
-      "size": 7205576
+      "size": 7206967
     }
   ]
 }
